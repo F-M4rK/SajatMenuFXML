@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" prefHeight="377.0" prefWidth="491.0" spacing="20.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.sajatmenufxml.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <children>
+      <MenuBar id="menu">
+        <menus>
+          <Menu id="Image-menu" mnemonicParsing="false" text="Image">
+            <items>
+              <MenuItem id="Image-open" onMenuValidation="#onImageOpenClick" mnemonicParsing="false" text="Open" />
+                  <MenuItem id="Image-close" onMenuValidation="#onImageCloseClick" mnemonicParsing="false" text="Close" />
+            </items>
+          </Menu>
+          <Menu id="Color-menu" mnemonicParsing="false" text="Color">
+            <items>
+              <MenuItem id="Color-red" onMenuValidation="#onRed" mnemonicParsing="false" text="Red" />
+                  <MenuItem id="Color-blue" onMenuValidation="#onBlue" mnemonicParsing="false" text="Blue" />
+                  <MenuItem id="Color-green" onMenuValidation="#onGreen" mnemonicParsing="false" text="Green" />
+            </items>
+          </Menu>
+        </menus>
+      </MenuBar>
+      <StackPane id="Color" prefHeight="292.0" prefWidth="481.0">
+         <children>
+            <ImageView id="imageview" fitHeight="204.0" fitWidth="240.0" pickOnBounds="true" preserveRatio="true" />
+         </children>
+      </StackPane>
+   </children>
+</VBox>
